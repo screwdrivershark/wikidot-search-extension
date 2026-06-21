@@ -6,9 +6,9 @@ It won't (currently) work on wikis that aren't a subdomain of "wikidot.com".
 
 ## Development
 
-`web-ext run -u "http://lasthaiku.wikidot.com"`
+`web-ext run -s src -u "http://lasthaiku.wikidot.com"`
 
-`web-ext lint`
+`web-ext -s src lint`
 
 If necessary, change ExecutionPolicy on Windows.
 
@@ -16,6 +16,10 @@ If necessary, change ExecutionPolicy on Windows.
 Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Unrestricted
 Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Restricted
 ```
+
+## Build
+
+`web-ext -s src build`
 
 ## Icons
 
